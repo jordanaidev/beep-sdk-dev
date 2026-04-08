@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+coverage
+*.tsbuildinfo
+
+# Generated tarballs - should be built fresh, not committed
+*.tgz
+
+**/.DS_Store
